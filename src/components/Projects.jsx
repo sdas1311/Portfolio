@@ -10,8 +10,14 @@ const Projects = () => {
         <div >
             {PROJECTS.map((project, index) => (
                 <div key={index} className='flex flex-col md:flex-row justify-between items-center my-10 bg-project rounded-2xl'>
-                    <div className='md:w-1/2'>
-                        <img src={project.image} alt={project.title} className='w-full h-full object-cover rounded-l-2xl'/>
+                    <div className='md:w-1/2 w-full'>
+                        {project.image ? (
+                            <img src={project.image} alt={project.title} className='w-full h-full object-cover rounded-l-2xl'/>
+                        ) : (
+                            <div className='flex h-64 w-full items-center justify-center rounded-l-2xl bg-gradient-to-br from-pink-300 via-slate-500 to-purple-500 p-6 text-center text-2xl font-bold text-white'>
+                                {project.title}
+                            </div>
+                        )}
                     </div>
                     <div className='md:w-1/2 md:pl-10'>
                         <div className='flex flex-row justify-between'>

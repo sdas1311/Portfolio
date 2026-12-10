@@ -19,11 +19,13 @@ return (
                         sequence={[
                             'I am Soumya Das',
                             1000,
-                            'I am a Frontend Developer',
+                            'I am a Software Engineer',
                             1000,
-                            'I am a Backend Developer',
+                            'I build Full Stack Apps',
                             1000,
-                            'I am a Fullstack Developer',
+                            'I build Agentic AI & RAG Systems',
+                            1000,
+                            'I build Cloud Backend Services',
                             1000
                         ]}
                         wrapper="span"
@@ -32,7 +34,7 @@ return (
                         repeat={Infinity}
                     />
                     <p className="mt-8 px-2 text-lg leading-8 text-white font-semibold">
-                        Welcome to my Portfolio website.
+                        Associate Software Engineer at Bentley Systems.
                     </p>
                     <p className="text-lg px-2 leading-8 text-white font-semibold">
                         Join me on a journey to discover more about me and my works.

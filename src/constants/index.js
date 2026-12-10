@@ -3,53 +3,73 @@ import project2 from "../assets/projects/project-2.png";
 import project3 from "../assets/projects/project-3.png";
 import project4 from "../assets/projects/project-4.png";
 import project5 from "../assets/projects/project-5.png";
+import projectRag from "../assets/projects/project-rag.png";
+import projectBreastCancer from "../assets/projects/project-breast-cancer.png";
 
-export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. I have in depth knowledge in Data Structures andAlgorithms (DSA) and experience of programming in C / C++. I also have knowledge of some Machine Learning (ML) technologies. I have honed my skills in front-end technologies like React.js, as well as back-end technologies like Node.js, Express.js, Web sockets, and MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
-
-export const ABOUT_TEXT = `I am a dedicated and versatile full stack developer with a passion for creating efficient and user-friendly web applications. With 5 years of professional experience, I have worked with a variety of technologies, including React, Next.js, Node.js, MySQL, PostgreSQL, and MongoDB. My journey in web development began with a deep curiosity for how things work, and it has evolved into a career where I continuously strive to learn and adapt to new challenges. I thrive in collaborative environments and enjoy solving complex problems to deliver high-quality solutions. Outside of coding, I enjoy staying active, exploring new technologies, and contributing to open-source projects.`;
+export const HERO_CONTENT = `Software Engineer with experience in full-stack and AI-enabled application development, building responsive web applications, scalable backend services, REST APIs, and cloud-based solutions. Skilled in React, TypeScript, Python, C#/.NET, SQL/NoSQL databases, Azure, and CI/CD. Experienced in developing agentic AI applications, document-grounded RAG systems, MCP tools, and automated workflows, while delivering reliable software through testing, observability, and cross-functional collaboration.`;
 
 export const EXPERIENCES = [
   {
-    year: "2023 - Present",
-    role: "Senior Full Stack Developer",
-    company: "Google Inc.",
-    description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
+    year: "Aug 2025 - Present",
+    role: "Associate Software Engineer",
+    company: "Bentley Systems, Kolkata",
+    highlights: [
+      "Developed REST APIs in C#/ASP.NET Core for asynchronous job lifecycle management, including EF Core transactions, batch updates, terminal-state handling, soft deletion, and background cleanup.",
+      "Integrated audit-event processing with a transactional outbox, background delivery and acknowledgement, OIDC authentication, retries, and manual-review escalation to support traceable, resilient workflows.",
+      "Instrumented distributed workflows with structured logging, stage-level events, and execution telemetry; developed Azure Application Insights dashboards, KQL queries, and alerts for intermittent failures.",
+      "Created Azure DevOps YAML automation for certificate lifecycle tasks and cloud access management using Key Vault, service principals, and RBAC.",
+      "Built an AI-assisted pull-request review tool along with deploying a model in Azure AI Foundry.",
+      "Integrated an AI assistant into engineering software and developed MCP tools for natural-language-to-SQL queries, database reports, spreadsheet exports, and visualization capture.",
+      "Migrated legacy C++/Qt desktop workflows to Python/PySide6, adapting UI and resource mappings while maintaining functional behavior and output consistency.",
+      "Developed React/TypeScript features for engineering applications, including input forms, interactive 3D model visualization, state management, and frontend/backend communication.",
+      "Built guided engineering workflows and analysis-result visualizations; supported major frontend library upgrades and compatibility fixes across applications.",
+      "Integrated domain-specific analysis modules into an iTwin-based application, developing protobuf-based handlers for reliable service communication and serialized data processing.",
+    ],
+    technologies: ["C#", "ASP.NET Core", "EF Core", "Azure", "Azure DevOps", "KQL", "MCP", "Python", "PySide6", "React", "TypeScript", "iTwin.js"],
   },
   {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Adobe",
-    description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
-    technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
-  },
-  {
-    year: "2021 - 2022",
-    role: "Full Stack Developer",
-    company: "Facebook",
-    description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
-    technologies: ["Python", "Svelte", "Three.js", "Postgres"],
-  },
-  {
-    year: "2020 - 2021",
-    role: "Software Engineer",
-    company: "Paypal",
-    description: `Contributed to the development of web applications using JavaScript, React.js, and Node.js. Managed databases and implemented data storage solutions using MongoDB. Worked closely with product managers to prioritize features and enhancements.`,
-    technologies: ["Ruby", "Rails", "PHP", "Sqlite"],
+    year: "Jan 2025 - Jul 2025",
+    role: "Software Engineering Intern",
+    company: "Bentley Systems, Kolkata",
+    highlights: [
+      "Contributed to 3 PoC engineering applications, one of which was later selected for MVP development.",
+      "Developed components for engineering-analysis visualization and 3D model interaction; created reusable UI tools and widgets to improve usability.",
+      "Implemented Redux state management and persistence across application workflows.",
+    ],
+    technologies: ["React", "TypeScript", "Redux", "iTwin.js"],
   },
 ];
 
 export const PROJECTS = [
   {
-    title: "Synchronous Chat ",
+    title: "Enterprise Agentic RAG",
+    image: projectRag,
+    description:
+      `Document-grounded agentic RAG pipeline with LangGraph planner/retriever/responder nodes, conversational memory, a FastAPI query endpoint, and a Streamlit chat interface.
+      Parses and chunks PDF, DOCX, PPTX, HTML, and TXT documents locally; indexes Gemini embeddings in Qdrant and applies FlashRank semantic reranking to improve retrieval relevance.
+      Includes NeMo Guardrails for unsafe/off-topic inputs, Portkey gateway routing with fallback, LangSmith/Logfire tracing, and a RAGAS-based evaluation suite with six metrics and a dedicated evaluation UI.`,
+    technologies: ["Python", "LangGraph", "FastAPI", "Qdrant", "Streamlit", "Gemini Embeddings", "FlashRank", "NeMo Guardrails", "Portkey", "RAGAS"],
+    source: "https://github.com/sdas1311/Enterprise-Agentic-RAG",
+    visit: "",
+  },
+  {
+    title: "Early Breast Cancer Detection (ML)",
+    image: projectBreastCancer,
+    description:
+      `XGBoost-based machine-learning classification project comparing multiple models, using pandas, Matplotlib, and Seaborn for data preparation and visualization, with a Tkinter demonstration interface.
+      Published with Springer Nature (2026).`,
+    technologies: ["Python", "XGBoost", "Scikit-learn", "Pandas", "Matplotlib", "Seaborn", "Tkinter"],
+    source: "https://github.com/sdas1311/Machine-Learning-Model-for-Early-Breast-Cancer-Detection",
+    visit: "https://link.springer.com/chapter/10.1007/978-3-032-27845-6_36",
+  },
+  {
+    title: "Synchronous Chat",
     image: project1,
     description:
-      `This is a MERN-based full stack responsive chat app using sockets for realtime communication.
-      Users can signup or login in the app and can send & receive message between them along with emojis.
-      Users can also upload & send as well as receive & download files.
-      Mogoose ODM is used for Data Modelling, Socket.io for instant communication with authentication by JWT, user passwords are hashed, Multer is used for file handling,  and Zustand for Seamless State Management.`,
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Socket.io", "JWT", "Mongoose", "Multer", "Zustand"],
-    source: "https://github.com/sdas1311/Synchronous-Chat.git",
+      `Responsive MERN-stack real-time chat application with JWT authentication, password hashing, and Socket.IO messaging, including emoji support and file upload/download.
+      Uses Mongoose for data modeling, Multer for file handling, and Zustand for frontend state management.`,
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Socket.IO", "JWT", "Mongoose", "Multer", "Zustand"],
+    source: "https://github.com/sdas1311/Synchronous-Chat",
     visit: "",
   },
   {
@@ -83,8 +103,36 @@ export const PROJECTS = [
   },
 ];
 
+export const EDUCATION = [
+  {
+    institution: "Netaji Subhash Engineering College",
+    degree: "B.Tech, Computer Science and Engineering",
+    duration: "2021 - 2025",
+    score: "CGPA: 9.06/10",
+  },
+  {
+    institution: "Scottish Church Collegiate School (WBCHSE)",
+    degree: "Higher Secondary",
+    duration: "2019 - 2021",
+    score: "Percentage: 88.2%",
+  },
+  {
+    institution: "Scottish Church Collegiate School (WBBSE)",
+    degree: "Secondary",
+    duration: "2008 - 2019",
+    score: "Percentage: 86.43%",
+  },
+];
+
+export const CERTIFICATIONS = [
+  { title: "Published with Springer Nature: Machine Learning Model for Early Breast Cancer Detection", year: "2026", link: "https://link.springer.com/chapter/10.1007/978-3-032-27845-6_36" },
+  { title: "AWS Academy Cloud Foundations", year: "2024", link: "https://www.credly.com/badges/989567b5-b563-4245-ad5d-539e26e81d91/public_url" },
+  { title: "GirlScript Summer of Code Contributor", year: "2024", link: "https://www.linkedin.com/posts/soumya-das-5380a1221_girlscriptsummerofcode-girlscriptsummerofcode-activity-7195050573728030720-ZYkt" },
+  { title: "NPTEL: Programming, Data Structures and Algorithms Using Python", year: "2022", link: "https://nptel.ac.in/noc/E_Certificate/NPTEL22CS26S33750520NPTEL2201029488" },
+];
+
 export const CONTACT = {
-  address: "135, Swamiji Sarani Basak Bagan, Kolkata- 700048",
+  address: "Kolkata, India",
   phoneNo: "+91-6289472734 ",
   email: "dasronisoumya13@gmail.com",
 };

@@ -6,6 +6,8 @@ import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
 import Techstack from "./components/TechStacks";
 import About from "./components/About";
+import Experience from "./components/Experience";
+import Certifications from "./components/Certifications";
 
 const App = () => {
   return (
@@ -22,7 +24,9 @@ const App = () => {
                 <Hero />
                 <Techstack />
                 <About />
+                <Experience />
                 <Projects />
+                <Certifications />
                 <Contact />
               </>
             } />

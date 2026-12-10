@@ -5,7 +5,7 @@ import { FaSquareXTwitter } from 'react-icons/fa6'
 import { FaEnvelope } from 'react-icons/fa';
 
 const handleMail = () => {
-    window.open('mailto:example@example.com');
+    window.open('mailto:dasronisoumya13@gmail.com');
 };
 
 const handleLinkedIn = () => {
